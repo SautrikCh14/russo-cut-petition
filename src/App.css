@@ -1,0 +1,321 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #f5f3f0;
+  background: #090909;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  scroll-behavior: smooth;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  background: #090909;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.app {
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.navbar {
+  height: 76px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #242424;
+}
+
+.nav-logo {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 27px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.nav-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #aaa;
+}
+
+.hero {
+  min-height: 690px;
+  padding: 75px 10% 90px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 70px;
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 75% 45%, #321316 0%, transparent 42%),
+    #090909;
+}
+
+.hero-content {
+  max-width: 540px;
+  z-index: 1;
+}
+
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 4px;
+  font-weight: 700;
+  color: #d34a4f;
+  margin-bottom: 24px;
+}
+
+.hero h1 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 900;
+  font-size: clamp(65px, 8vw, 112px);
+  line-height: 0.87;
+  letter-spacing: -2px;
+}
+
+.hero h1 span {
+  color: #c92b32;
+}
+
+.hero-description {
+  max-width: 420px;
+  color: #a5a5a5;
+  line-height: 1.8;
+  font-size: 14px;
+  margin-top: 28px;
+}
+
+.hero-button {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 35px;
+  padding: 17px 23px;
+  background: #c92b32;
+  color: white;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  transition: background 0.25s, transform 0.25s;
+}
+
+.hero-button:hover {
+  background: #e13a42;
+  transform: translateY(-3px);
+}
+
+.hero-poster {
+  width: min(370px, 38%);
+  flex-shrink: 0;
+  position: relative;
+  z-index: 1;
+  border: 1px solid #493033;
+  padding: 8px;
+  background: #151112;
+  box-shadow: 0 25px 80px #000;
+  transform: rotate(2deg);
+  transition: transform 0.4s ease;
+}
+
+.hero-poster:hover {
+  transform: rotate(0deg) scale(1.02);
+}
+
+.hero-poster img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+}
+
+.petition {
+  padding: 100px 20px;
+  text-align: center;
+  border-top: 1px solid #242424;
+  background: #0d0d0d;
+}
+
+.petition .eyebrow {
+  margin-bottom: 22px;
+}
+
+.petition h2 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 900;
+  font-size: clamp(45px, 7vw, 85px);
+  line-height: 0.95;
+  margin-bottom: 35px;
+}
+
+.signature-count {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(65px, 9vw, 95px);
+  font-weight: 900;
+  line-height: 1;
+  margin: 20px 0 5px;
+}
+
+.count-label {
+  color: #888;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.progress-container {
+  max-width: 550px;
+  margin: 35px auto 0;
+  text-align: left;
+}
+
+.progress-bar {
+  height: 5px;
+  width: 100%;
+  background: #292929;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #c92b32;
+  transition: width 0.5s ease;
+}
+
+.progress-labels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 13px;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  color: #777;
+}
+
+.petition-form {
+  display: flex;
+  max-width: 550px;
+  margin: 38px auto 0;
+  gap: 10px;
+}
+
+.petition-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 18px;
+  background: #171717;
+  border: 1px solid #333;
+  outline: none;
+  color: white;
+  font: inherit;
+  font-size: 12px;
+}
+
+.petition-form input:focus {
+  border-color: #c92b32;
+}
+
+.petition-form input::placeholder {
+  color: #777;
+}
+
+.petition-form button {
+  min-width: 150px;
+  padding: 0 23px;
+  border: none;
+  background: #c92b32;
+  color: white;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.petition-form button:hover:not(:disabled) {
+  background: #e13a42;
+}
+
+.petition-form button:disabled {
+  cursor: default;
+  opacity: 0.9;
+}
+
+.form-message {
+  margin-top: 15px;
+  color: #d88b8e;
+  font-size: 12px;
+}
+
+.footer {
+  min-height: 75px;
+  padding: 20px 8%;
+  border-top: 1px solid #242424;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+@media (max-width: 760px) {
+  .navbar {
+    padding: 0 6%;
+  }
+
+  .hero {
+    padding: 65px 7% 80px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 55px;
+  }
+
+  .hero-content {
+    width: 100%;
+  }
+
+  .hero-poster {
+    width: min(300px, 85%);
+    align-self: center;
+  }
+
+  .petition {
+    padding: 85px 7%;
+  }
+
+  .petition-form {
+    flex-direction: column;
+  }
+
+  .petition-form input,
+  .petition-form button {
+    min-height: 54px;
+  }
+
+  .footer {
+    text-align: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}
