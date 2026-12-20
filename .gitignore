@@ -29,3 +29,4 @@ dist-ssr
 
 # Server dependencies
 server/node_modules
+.neon
